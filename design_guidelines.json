@@ -1,0 +1,78 @@
+{
+  "theme": "Light",
+  "archetype": "1 (Organic & Earthy) - Apple Health Inspired",
+  "typography": {
+    "heading_font": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
+    "body_font": "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
+    "hierarchy": {
+      "h1": "text-3xl font-bold tracking-tight text-[#000000]",
+      "h2": "text-2xl font-semibold tracking-tight text-[#000000]",
+      "h3": "text-xl font-medium tracking-tight text-[#000000]",
+      "body": "text-base font-normal text-[#3C3C43]",
+      "caption": "text-xs font-semibold text-[#8E8E93] uppercase tracking-wider",
+      "large_metric": "text-5xl font-bold tracking-tighter"
+    }
+  },
+  "colors": {
+    "background": "#F2F2F7",
+    "surface": "#FFFFFF",
+    "primary": "#34C759",
+    "secondary": "#007AFF",
+    "accent_calories": "#FF3B30",
+    "accent_protein": "#32ADE6",
+    "accent_carbs": "#FF9500",
+    "accent_fats": "#AF52DE",
+    "text_primary": "#000000",
+    "text_secondary": "#8E8E93",
+    "border": "rgba(0, 0, 0, 0.05)"
+  },
+  "layout": {
+    "spacing_system": "Generous Apple-style padding (p-4, p-6, p-8)",
+    "border_radius": "rounded-[24px] for primary cards, rounded-full for buttons and pills",
+    "shadows": "shadow-[0_2px_12px_rgba(0,0,0,0.04)] for floating cards",
+    "navigation": "Glassmorphism bottom tab bar (backdrop-blur-2xl bg-white/80 border-t border-black/5)"
+  },
+  "components": {
+    "cards": "White background, large border radius (rounded-[24px]), very subtle shadow, no visible heavy border, optical padding.",
+    "bottom_sheets": "Rounded top corners (rounded-t-[32px]), visible drag handle (w-10 h-1.5 bg-gray-300 rounded-full mb-4 mx-auto), seamless slide-up transition.",
+    "buttons": "Large touch targets (min-h-[50px] or h-14), full width, solid primary color, rounded-2xl font-semibold text-white. Use subtle scale-down on active.",
+    "progress_rings": "Nested SVG circular progress rings mimicking Apple Fitness. Vivid colors against muted translucent tracks, round stroke caps.",
+    "camera_view": "Full screen or large card view with rounded edges, translucent overlay controls, central frame brackets for scanning.",
+    "tags": "Pill-shaped (rounded-full) with soft background tint of the accent color and bold text (e.g., bg-red-100 text-red-600 for high calories/allergens)."
+  },
+  "motion": {
+    "transitions": "Spring animations for modals and sheets (framer-motion type: 'spring', stiffness: 300, damping: 30), smooth opacity fades for data updates.",
+    "hover_active": "active:scale-[0.97] opacity-90 transition-all duration-200 for buttons and interactive cards."
+  },
+  "media": {
+    "image_urls": [
+      {
+        "url": "https://images.pexels.com/photos/2027696/pexels-photo-2027696.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "hero_food",
+        "description": "Colorful bowl of fresh fruits with a mix of berries and seeds"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1606757819934-d61a9f7279d5?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "category": "recent_scan_salad",
+        "description": "Vegetable salad in clear glass bowl"
+      },
+      {
+        "url": "https://images.pexels.com/photos/8286766/pexels-photo-8286766.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "recent_scan_poke",
+        "description": "Colorful poke bowl featuring shrimp, vegetables, and rice"
+      }
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Build a mobile web experience optimized for mobile viewports, mimicking an Expo/React Native iOS UI.",
+    "Layout structure: Create a fixed bottom tab navigator (Scan, History, Today) with glassmorphism (backdrop-blur-xl bg-white/70) and SF Symbol-style lucide icons.",
+    "Scan Tab: Act as the main hero screen. Display a simulated camera viewfinder taking up the top half, with 'Recent Scans' horizontal list below. Add a floating primary button for 'Upload from Gallery'.",
+    "Food Analysis Results: Display as a bottom sheet modal that slides up over the view. It should include the food name, a large health score, macronutrient breakdown, and allergen warnings in soft pill tags.",
+    "History Tab: List view of past scans with a sticky search bar at the top (bg-gray-100 rounded-xl).",
+    "Today Tab: Mimic Apple Fitness. Use SVG to create 3 nested progress rings (Calories, Protein, Carbs). Below rings, list the day's meals (Breakfast, Lunch, Dinner).",
+    "Mock the AI Google Gemini Vision response with realistic nutritional data for the provided images (e.g., 'Fresh Fruit Bowl', 350 kcal).",
+    "Typography: EXCLUSIVELY use the system-ui / -apple-system stack. NEVER use Inter, Roboto, or generic serif fonts for headings. Emphasize large, bold, tracking-tight numbers for metrics.",
+    "All interactive elements (tabs, buttons, list items) MUST include a 'data-testid' attribute (e.g., data-testid='tab-scan', data-testid='upload-gallery-btn').",
+    "Backgrounds should be iOS grouped background (#F2F2F7) and cards pure white (#FFFFFF) to create clean, legible hierarchy."
+  ]
+}
